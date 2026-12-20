@@ -1,0 +1,373 @@
+/* Font di-host sendiri (subset latin dari Google Fonts, lisensi SIL OFL 1.1) */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url('./assets/fonts/rubik-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./assets/fonts/space-mono-400-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Space Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./assets/fonts/space-mono-700-latin.woff2') format('woff2');
+}
+
+:root {
+  --navy: #0f1e3d;
+  --cream: #f6f0e6;
+  --sand: #e1d4c1;
+  --sand-dark: #d6c7b1;
+  --line: #cdbda5;
+  --yellow: #ffd23f;
+  --muted: #4a5468;
+  --muted-light: #c9d0dd;
+  --mono: 'Space Mono', ui-monospace, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--sand);
+  color: var(--navy);
+  font-family: 'Rubik', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--navy);
+  text-decoration: none;
+}
+a:hover {
+  color: #000;
+}
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+.mono {
+  font-family: var(--mono);
+}
+.muted {
+  color: var(--muted);
+}
+.small {
+  font-size: 12px;
+}
+.underline {
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+/* Halaman: lebar desain 390px, melebar sampai 440px, di tengah di layar besar */
+.page {
+  width: 100%;
+  max-width: 440px;
+  min-height: 100vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  padding: 40px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+.logo {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo__word {
+  display: flex;
+  align-items: baseline;
+  font-weight: 800;
+  font-size: 30px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--cream);
+}
+.logo__sock {
+  margin: 0 -3px 0 1px;
+  position: relative;
+  top: 1px;
+}
+.header__name {
+  margin-top: 6px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.header__tagline {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.header__bio {
+  margin-top: 4px;
+  font-size: 15px;
+  line-height: 1.45;
+  max-width: 300px;
+}
+.marker {
+  background: linear-gradient(transparent 62%, var(--yellow) 62%);
+}
+
+/* Statistik */
+.stats {
+  margin: 0 24px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: var(--cream);
+  border-radius: 16px;
+}
+.stats__item {
+  padding: 14px 6px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.stats__item + .stats__item {
+  border-left: 1px solid var(--line);
+}
+.stats__value {
+  font-weight: 700;
+  font-size: 18px;
+}
+.stats__label {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Tombol link utama */
+.main-links {
+  padding: 24px 24px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.main-links__row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.btn {
+  min-height: 52px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  transition: transform 0.12s ease;
+}
+.btn:active {
+  transform: scale(0.98);
+}
+.btn--primary,
+.btn--dark {
+  min-height: 56px;
+  gap: 10px;
+  font-size: 17px;
+}
+.btn--primary {
+  background: var(--yellow);
+}
+.btn--dark {
+  background: var(--navy);
+  color: var(--cream);
+}
+.btn--dark:hover {
+  color: #fff;
+}
+.btn--outline {
+  min-height: 56px;
+  border: 2px solid var(--navy);
+}
+
+/* Section umum */
+.section {
+  padding: 24px 24px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.section--spaced {
+  padding-top: 28px;
+}
+.section h2 {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.section__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+/* Kotak foto/placeholder */
+.slot {
+  border-radius: 12px;
+  background: var(--sand-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-size: 11px;
+  color: var(--muted);
+}
+.slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Produk */
+.product {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 10px;
+  background: var(--cream);
+  border-radius: 16px;
+}
+.product__img {
+  width: 96px;
+  height: 96px;
+  flex: 0 0 96px;
+}
+.product__body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.product__name {
+  font-weight: 700;
+  font-size: 17px;
+}
+
+/* Promo paket seminggu */
+.promo {
+  background: var(--yellow);
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.promo__badge {
+  align-self: flex-start;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  background: var(--navy);
+  color: var(--yellow);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+.promo__title {
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+}
+
+/* Catatan paket 3 */
+.bundle {
+  background: var(--navy);
+  color: var(--cream);
+  border-radius: 16px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.bundle__title {
+  font-weight: 800;
+  font-size: 18px;
+}
+.bundle__text {
+  font-size: 14px;
+  color: var(--muted-light);
+}
+.bundle__hl {
+  color: var(--yellow);
+  font-weight: 700;
+}
+
+/* Grid video TikTok */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.video-grid__item {
+  display: block;
+}
+.video-grid__slot {
+  aspect-ratio: 9 / 16;
+}
+
+/* FAQ */
+.faq {
+  gap: 10px;
+}
+.faq__item {
+  background: var(--cream);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+.faq__item summary {
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+}
+.faq__item p {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Footer */
+.footer {
+  margin-top: auto;
+  padding: 36px 24px 32px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+}
