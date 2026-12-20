@@ -1,7 +1,9 @@
 import Link from './Link';
-import Placeholder from './Placeholder';
 
+// Hanya tampil kalau ada thumbnail sungguhan; kotak kosong tidak dijual ke pengunjung.
 export default function TikTokGrid({ videos, allHref }) {
+  const ready = videos.filter((v) => v.thumbnail);
+  if (ready.length === 0) return null;
   return (
     <section className="section section--spaced">
       <div className="section__head">
@@ -11,9 +13,9 @@ export default function TikTokGrid({ videos, allHref }) {
         </Link>
       </div>
       <div className="video-grid">
-        {videos.map((v) => (
-          <Link key={v.label} href={v.href} className="video-grid__item" aria-label={v.label}>
-            <Placeholder src={v.thumbnail} label={v.label} className="video-grid__slot" />
+        {ready.map((v) => (
+          <Link key={v.label} href={v.href} className="video-grid__item">
+            <img src={v.thumbnail} alt={v.label} loading="lazy" />
           </Link>
         ))}
       </div>

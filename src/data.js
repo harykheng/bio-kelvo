@@ -8,11 +8,20 @@ export const profile = {
   bioHighlight: 'harga masuk akal.',
 };
 
+// Tampil sebagai satu baris bukti sosial di bawah bio.
 export const stats = [
-  { value: '[ANGKA]', label: 'Followers IG' }, // TODO
-  { value: '[ANGKA]', label: 'Followers TikTok' }, // TODO
-  { value: '[RATING]', label: 'Rating Shopee' }, // TODO
+  { value: '[ANGKA]', label: 'followers IG' }, // TODO
+  { value: '[ANGKA]', label: 'di TikTok' }, // TODO
+  { value: '[RATING]', label: 'rating Shopee' }, // TODO
 ];
+
+// Warna titik swatch untuk tiap nama warna produk.
+export const colorSwatches = {
+  Hitam: '#16171B',
+  Putih: '#FFFFFF',
+  Abu: '#9A9C9F',
+  Navy: '#1F2D52',
+};
 
 export const links = {
   shopee: '#', // TODO: link toko Shopee
@@ -26,36 +35,35 @@ export const links = {
 export const products = [
   {
     name: 'Kelvo Daily Ankle',
+    cut: 'ankle', // menentukan ilustrasi tinggi kaos kaki selama foto belum ada
     colors: ['Hitam', 'Putih', 'Abu', 'Navy'],
     image: null, // TODO: path foto, mis. '/products/ankle.jpg'
-    imageLabel: 'Foto Ankle',
     href: '#', // TODO
   },
   {
     name: 'Kelvo Low',
+    cut: 'low',
     colors: ['Hitam', 'Putih', 'Abu'],
     image: null,
-    imageLabel: 'Foto Low',
     href: '#',
   },
   {
     name: 'Kelvo Daily Crew',
+    cut: 'crew',
     colors: ['Hitam', 'Putih', 'Abu', 'Navy'],
     image: null,
-    imageLabel: 'Foto Crew',
     href: '#',
   },
   {
     name: 'Kelvo Cushion',
+    cut: 'cushion',
     colors: ['Hitam', 'Putih'],
     image: null,
-    imageLabel: 'Foto Cushion',
     href: '#',
   },
 ];
 
 export const weeklyPack = {
-  badge: 'PAKET SEMINGGU',
   title: '7 pasang sewarna. Nggak ada lagi kaos kaki ganjil.',
   cta: 'Lihat Paket Seminggu',
   href: '#', // TODO
@@ -65,8 +73,11 @@ export const bundleNote = {
   title: 'Satu pasang nggak pernah cukup.',
   text: 'Ambil paket 3 pasang,',
   highlight: 'lebih hemat per pasang.',
+  href: '#', // TODO: link paket 3 pasang di Shopee
 };
 
+// Section "Terbaru di TikTok" baru muncul kalau minimal satu video punya thumbnail.
+// Kotak kosong tidak ditampilkan ke pengunjung.
 export const tiktokVideos = [
   { label: 'Video 1', thumbnail: null, href: '#' }, // TODO
   { label: 'Video 2', thumbnail: null, href: '#' },
