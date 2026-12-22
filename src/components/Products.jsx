@@ -12,7 +12,7 @@ function Swatches({ colors, palette }) {
           <span key={c} className="swatch" style={{ background: palette[c] ?? '#ccc' }} title={c} />
         ))}
       </span>
-      <span className="swatches__names">{colors.join(' · ')}</span>
+      <span className="swatches__names">{colors.length} warna</span>
     </div>
   );
 }
