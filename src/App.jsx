@@ -8,7 +8,7 @@ import * as data from './data';
 export default function App() {
   return (
     <div className="page">
-      <Header profile={data.profile} stats={data.stats} />
+      <Header profile={data.profile} />
       <MainLinks links={data.links} />
       <Products
         products={data.products}

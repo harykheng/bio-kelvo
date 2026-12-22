@@ -1,5 +1,4 @@
 // Semua isi halaman ada di sini. Ganti nilai bertanda TODO sebelum dipakai live.
-// Link yang masih '#' tetap bisa diklik tapi tidak ke mana-mana.
 
 export const profile = {
   name: 'Kelvo Socks',
@@ -7,13 +6,6 @@ export const profile = {
   bio: 'Kaos kaki harian yang nyaman,',
   bioHighlight: 'harga masuk akal.',
 };
-
-// Tampil sebagai satu baris bukti sosial di bawah bio.
-export const stats = [
-  { value: '[ANGKA]', label: 'followers IG' }, // TODO
-  { value: '[ANGKA]', label: 'di TikTok' }, // TODO
-  { value: '[RATING]', label: 'rating Shopee' }, // TODO
-];
 
 // Warna titik swatch untuk tiap nama warna produk.
 export const colorSwatches = {
@@ -24,12 +16,12 @@ export const colorSwatches = {
 };
 
 export const links = {
-  shopee: '#', // TODO: link toko Shopee
-  tiktokShop: '#', // TODO: link TikTok Shop
-  instagram: '#', // TODO: https://instagram.com/...
-  tiktok: '#', // TODO: https://tiktok.com/@...
-  whatsapp: '#', // TODO: https://wa.me/62xxxxxxxxxx?text=...
-  tiktokAll: '#', // TODO: halaman profil TikTok
+  shopee: 'https://shopee.co.id/kelvosocks',
+  tiktokShop: 'https://vt.tiktok.com/ZS9aGk2YwVFBj-jcpyM/',
+  instagram: null, // TODO: isi link IG; selama null, tombol Instagram disembunyikan
+  tiktok: 'https://www.tiktok.com/@kelvo.socks',
+  whatsapp: 'https://wa.me/6287780722878?text=Halo%20Kelvo%2C%20mau%20tanya%20stok',
+  tiktokAll: 'https://www.tiktok.com/@kelvo.socks',
 };
 
 export const products = [
@@ -38,65 +30,62 @@ export const products = [
     cut: 'ankle', // menentukan ilustrasi tinggi kaos kaki selama foto belum ada
     colors: ['Hitam', 'Putih', 'Abu', 'Navy'],
     image: null, // TODO: path foto, mis. '/products/ankle.jpg'
-    href: '#', // TODO
+    href: 'https://s.shopee.co.id/5VXsBhEwYG',
   },
   {
     name: 'Kelvo Low',
     cut: 'low',
     colors: ['Hitam', 'Putih', 'Abu'],
     image: null,
-    href: '#',
+    href: 'https://s.shopee.co.id/7VIwZOUA4y',
   },
   {
     name: 'Kelvo Daily Crew',
     cut: 'crew',
     colors: ['Hitam', 'Putih', 'Abu', 'Navy'],
     image: null,
-    href: '#',
+    href: 'https://s.shopee.co.id/qm2d9XCua',
   },
   {
     name: 'Kelvo Cushion',
     cut: 'cushion',
     colors: ['Hitam', 'Putih'],
     image: null,
-    href: '#',
+    href: 'https://s.shopee.co.id/4LLunb9mn3',
   },
 ];
 
 export const weeklyPack = {
   title: '7 pasang sewarna. Nggak ada lagi kaos kaki ganjil.',
   cta: 'Lihat Paket Seminggu',
-  href: '#', // TODO
+  href: 'https://s.shopee.co.id/5VXsBhEwYG',
 };
 
 export const bundleNote = {
   title: 'Satu pasang nggak pernah cukup.',
   text: 'Ambil paket 3 pasang,',
   highlight: 'lebih hemat per pasang.',
-  href: '#', // TODO: link paket 3 pasang di Shopee
+  href: 'https://s.shopee.co.id/5VXsBhEwYG',
 };
 
 // Section "Terbaru di TikTok" baru muncul kalau minimal satu video punya thumbnail.
 // Kotak kosong tidak ditampilkan ke pengunjung.
 export const tiktokVideos = [
-  { label: 'Video 1', thumbnail: null, href: '#' }, // TODO
-  { label: 'Video 2', thumbnail: null, href: '#' },
-  { label: 'Video 3', thumbnail: null, href: '#' },
+  { label: 'Video 1', thumbnail: null, href: 'https://www.tiktok.com/@kelvo.socks' }, // TODO: thumbnail & link video
+  { label: 'Video 2', thumbnail: null, href: 'https://www.tiktok.com/@kelvo.socks' },
+  { label: 'Video 3', thumbnail: null, href: 'https://www.tiktok.com/@kelvo.socks' },
 ];
 
 export const faqs = [
+  // "Ukurannya berapa?" dihapus sampai ukuran asli dipastikan.
   {
-    q: 'Ukurannya berapa?',
-    a: 'All size dewasa, [EU ...], panjang telapak [... cm]. Tinggi diukur dari dasar tumit.', // TODO
+    q: 'Cara rawatnya?',
+    a: 'Cuci dibalik, pakai air biasa, jangan pakai pemutih. Jemur di tempat teduh, nggak perlu disetrika.',
     open: true,
   },
   {
-    q: 'Cara rawatnya?',
-    a: 'Cuci terbalik, air dingin, jemur di tempat teduh.',
-  },
-  {
     q: 'Dikirim dari mana?',
-    a: '[KOTA PENGIRIMAN]', // TODO
+    a: 'Dikirim dari Bekasi, diproses di hari yang sama kalau order sebelum 12:00 WIB.',
   },
 ];
 

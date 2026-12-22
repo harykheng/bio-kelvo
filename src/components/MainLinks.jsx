@@ -11,9 +11,11 @@ export default function MainLinks({ links }) {
         <BagIcon /> Belanja di TikTok Shop
       </Link>
       <div className="main-links__row">
-        <Link href={links.instagram} className="btn btn--outline">
-          <InstagramIcon /> Instagram
-        </Link>
+        {links.instagram && (
+          <Link href={links.instagram} className="btn btn--outline">
+            <InstagramIcon /> Instagram
+          </Link>
+        )}
         <Link href={links.tiktok} className="btn btn--outline">
           <TikTokIcon /> TikTok
         </Link>

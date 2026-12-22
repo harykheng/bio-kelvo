@@ -1,6 +1,6 @@
 import { SockL } from './Icons';
 
-export default function Header({ profile, stats }) {
+export default function Header({ profile }) {
   return (
     <header className="header">
       <div className="logo" role="img" aria-label="Logo Kelvo">
@@ -17,13 +17,6 @@ export default function Header({ profile, stats }) {
         <br />
         <span className="marker">{profile.bioHighlight}</span>
       </p>
-      <ul className="proof" aria-label="Statistik">
-        {stats.map((s) => (
-          <li key={s.label}>
-            <strong className="mono">{s.value}</strong> {s.label}
-          </li>
-        ))}
-      </ul>
     </header>
   );
 }
