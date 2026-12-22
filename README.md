@@ -15,7 +15,7 @@ npm run build    # hasil statis di folder dist/
 Semua teks, link, dan foto ada di `src/data.js`. Cari tanda `TODO`:
 
 - `links.instagram`: masih `null`; tombol Instagram baru muncul setelah diisi
-- `products[].image`: taruh foto di `public/` lalu isi path, mis. `/products/ankle.jpg`. Selama kosong, yang tampil ilustrasi kaos kaki sesuai `cut` (ankle/low/crew/cushion).
+- `products[].image`: foto di `public/products/` (crop persegi 320px dari foto katalog). Kalau diisi `null`, yang tampil ilustrasi kaos kaki sesuai `cut`.
 - `tiktokVideos[].thumbnail`: section "Terbaru di TikTok" baru muncul kalau minimal satu thumbnail diisi.
 
 Link eksternal otomatis dibuka di tab baru (`target="_blank" rel="noopener"`). Gambar preview saat link dibagikan: `public/og.jpg`.

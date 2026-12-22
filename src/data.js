@@ -29,28 +29,28 @@ export const products = [
     name: 'Kelvo Daily Ankle',
     cut: 'ankle', // menentukan ilustrasi tinggi kaos kaki selama foto belum ada
     colors: ['Hitam', 'Putih', 'Abu', 'Navy'],
-    image: null, // TODO: path foto, mis. '/products/ankle.jpg'
+    image: '/products/ankle.webp',
     href: 'https://s.shopee.co.id/5VXsBhEwYG',
   },
   {
     name: 'Kelvo Low',
     cut: 'low',
     colors: ['Hitam', 'Putih', 'Abu'],
-    image: null,
+    image: '/products/low.webp',
     href: 'https://s.shopee.co.id/7VIwZOUA4y',
   },
   {
     name: 'Kelvo Daily Crew',
     cut: 'crew',
     colors: ['Hitam', 'Putih', 'Abu', 'Navy'],
-    image: null,
+    image: '/products/crew.webp',
     href: 'https://s.shopee.co.id/qm2d9XCua',
   },
   {
     name: 'Kelvo Cushion',
     cut: 'cushion',
     colors: ['Hitam', 'Putih'],
-    image: null,
+    image: '/products/cushion.webp',
     href: 'https://s.shopee.co.id/4LLunb9mn3',
   },
 ];
