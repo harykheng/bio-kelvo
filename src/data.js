@@ -2,9 +2,15 @@
 
 export const profile = {
   name: 'Kelvo Socks',
-  tagline: 'everyday socks',
-  bio: 'Kaos kaki harian yang nyaman,',
-  bioHighlight: 'harga masuk akal.',
+  headline: 'Nggak ada lagi kaos kaki',
+  headlineAccent: 'ganjil.',
+  bio: 'Kaos kaki harian yang nyaman, harga masuk akal.',
+};
+
+// Foto besar paling atas; mengarah ke produk pertama di daftar `products`.
+export const hero = {
+  image: '/products/ankle-wide.webp',
+  productIndex: 0,
 };
 
 // Warna titik swatch untuk tiap nama warna produk.
@@ -56,7 +62,7 @@ export const products = [
 ];
 
 export const weeklyPack = {
-  title: '7 pasang sewarna. Nggak ada lagi kaos kaki ganjil.',
+  title: '7 pasang sewarna.',
   cta: 'Lihat Paket Seminggu',
   href: 'https://s.shopee.co.id/5VXsBhEwYG',
 };

@@ -4,16 +4,16 @@ import { ArrowIcon } from './Icons';
 
 const DAYS = ['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'];
 
-function Swatches({ colors, palette }) {
+export function Swatches({ colors, palette, compact = false }) {
   return (
-    <div className="swatches" aria-label={`Warna: ${colors.join(', ')}`}>
+    <span className="swatches" role="img" aria-label={`Warna: ${colors.join(', ')}`}>
       <span className="swatches__dots" aria-hidden="true">
         {colors.map((c) => (
           <span key={c} className="swatch" style={{ background: palette[c] ?? '#ccc' }} title={c} />
         ))}
       </span>
-      <span className="swatches__names">{colors.length} warna</span>
-    </div>
+      {!compact && <span className="swatches__names" aria-hidden="true">{colors.length} warna</span>}
+    </span>
   );
 }
 

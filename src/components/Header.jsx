@@ -1,22 +1,33 @@
-import { SockL } from './Icons';
+import Link from './Link';
+import { SockL, TikTokIcon, WhatsAppIcon, InstagramIcon } from './Icons';
 
-export default function Header({ profile }) {
+export function Wordmark({ label }) {
   return (
-    <header className="header">
-      <div className="logo" role="img" aria-label="Logo Kelvo">
-        <div className="logo__word">
-          <span>ke</span>
-          <SockL />
-          <span>vo</span>
-        </div>
-      </div>
-      <h1 className="header__name">{profile.name}</h1>
-      <div className="mono header__tagline">{profile.tagline}</div>
-      <p className="header__bio">
-        {profile.bio}
-        <br />
-        <span className="marker">{profile.bioHighlight}</span>
-      </p>
+    <span className="logo" role="img" aria-label={label}>
+      <span>ke</span>
+      <SockL width={16} height={22} />
+      <span>vo</span>
+    </span>
+  );
+}
+
+export default function Header({ profile, links }) {
+  return (
+    <header className="top">
+      <Wordmark label={profile.name} />
+      <nav className="top__links" aria-label="Kontak & sosial">
+        {links.instagram && (
+          <Link href={links.instagram} className="icon-btn" aria-label="Instagram">
+            <InstagramIcon />
+          </Link>
+        )}
+        <Link href={links.tiktok} className="icon-btn" aria-label="TikTok">
+          <TikTokIcon />
+        </Link>
+        <Link href={links.whatsapp} className="icon-btn" aria-label="Tanya stok via WhatsApp">
+          <WhatsAppIcon />
+        </Link>
+      </nav>
     </header>
   );
 }

@@ -42,9 +42,9 @@ export function WhatsAppIcon({ size = 18 }) {
 }
 
 // Huruf "l" berbentuk kaos kaki di logo Kelvo
-export function SockL() {
+export function SockL({ width = 18, height = 25 }) {
   return (
-    <svg className="logo__sock" width="18" height="25" viewBox="0 0 84 120" aria-hidden="true">
+    <svg className="logo__sock" width={width} height={height} viewBox="0 0 84 120" aria-hidden="true">
       <path
         d="M13 0 H33 Q36 0 36 3 V80 Q36 86 42 88 L70 96 Q82 100 81 110 Q80 120 68 120 L26 120 Q10 120 10 103 V3 Q10 0 13 0 Z"
         fill="#F6F0E6"

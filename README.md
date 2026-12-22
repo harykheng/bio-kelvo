@@ -14,7 +14,9 @@ npm run build    # hasil statis di folder dist/
 
 Semua teks, link, dan foto ada di `src/data.js`. Cari tanda `TODO`:
 
-- `links.instagram`: masih `null`; tombol Instagram baru muncul setelah diisi
+- `hero`: foto besar paling atas (`public/products/ankle-wide.webp`) dan produk yang dituju
+
+- `links.instagram`: masih `null`; ikon Instagram di bar atas baru muncul setelah diisi
 - `products[].image`: foto di `public/products/` (crop persegi 320px dari foto katalog). Kalau diisi `null`, yang tampil ilustrasi kaos kaki sesuai `cut`.
 - `tiktokVideos[].thumbnail`: section "Terbaru di TikTok" baru muncul kalau minimal satu thumbnail diisi.
 
@@ -26,7 +28,7 @@ Link eksternal otomatis dibuka di tab baru (`target="_blank" rel="noopener"`). G
 src/
   data.js            isi halaman
   App.jsx            susunan section
-  components/        Header, MainLinks, Products, SockFigure, TikTokGrid, Faq, Icons
+  components/        Header, Hero, Products, SockFigure, TikTokGrid, Faq, Dock (tombol belanja menempel di bawah), Icons
   styles.css         gaya + @font-face
   assets/fonts/      Rubik & Space Mono (subset latin, SIL OFL 1.1)
 ```
